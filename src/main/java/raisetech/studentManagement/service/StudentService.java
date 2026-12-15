@@ -34,7 +34,7 @@ public class StudentService {
    */
   public List<StudentDetail> searchStudentList() {
     List<Student> studentList = repository.search();
-    List<StudentCourse> studentCourseList = repository.searchStudentsCourses();
+    List<StudentCourse> studentCourseList = repository.searchStudentCourse();
     return converter.convertStudentDetails(studentList, studentCourseList);
   }
   /**

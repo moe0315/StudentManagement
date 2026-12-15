@@ -1,10 +1,7 @@
 package raisetech.studentManagement.repository;
 
 import java.util.List;
-import org.apache.ibatis.annotations.Insert;
 import org.apache.ibatis.annotations.Mapper;
-import org.apache.ibatis.annotations.Select;
-import org.apache.ibatis.annotations.Update;
 import raisetech.studentManagement.data.Student;
 import raisetech.studentManagement.data.StudentCourse;
 
@@ -24,7 +21,7 @@ public interface StudentRepository {
    * 受講生のコース情報の全件検索を行います。
    * @return　受講生のコース情報（全件）
    */
-  List<StudentCourse> searchStudentsCourses();
+  List<StudentCourse> searchStudentCourse();
 
   /**
    * 受講生の検索を行います。
